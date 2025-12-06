@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - DIU CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="photos/clubLogo1.jpg" alt="CIS Club Logo">
+                <span>DIU CIS Club</span>
+            </a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="members.html">Join</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>Get in touch with the DIU CIS Club team</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>cisclub@diu.edu.bd</p>
+                    <p>info@diucisclub.org</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>+880 1234-567890</p>
+                    <p>+880 9876-543210</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Address</h3>
+                    <p>Daffodil International University</p>
+                    <p>Dhanmondi, Dhaka-1205</p>
+                    <p>Bangladesh</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Office Hours</h3>
+                    <p>Sunday - Thursday</p>
+                    <p>9:00 AM - 5:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <div class="form-container">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Your Name *</label>
+                        <input type="text" id="contactName" name="contactName" required>
+                        <span class="error">Please enter your name</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required>
+                        <span class="error">Please enter a valid email address</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <input type="text" id="contactSubject" name="contactSubject" required>
+                        <span class="error">Please enter a subject</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="6" required></textarea>
+                        <span class="error">Please enter your message</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Follow Us</h2>
+            <div style="text-align: center;">
+                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="#" style="text-decoration: none; color: var(--primary-color); font-size: 1.5rem; font-weight: 600;">Facebook</a>
+                    <a href="#" style="text-decoration: none; color: var(--primary-color); font-size: 1.5rem; font-weight: 600;">Twitter</a>
+                    <a href="#" style="text-decoration: none; color: var(--primary-color); font-size: 1.5rem; font-weight: 600;">LinkedIn</a>
+                    <a href="#" style="text-decoration: none; color: var(--primary-color); font-size: 1.5rem; font-weight: 600;">Instagram</a>
+                    <a href="#" style="text-decoration: none; color: var(--primary-color); font-size: 1.5rem; font-weight: 600;">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DIU CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="events.html">Events</a>
+                    <a href="members.html">Join</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <a href="resources.html">Projects</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: cisclub@diu.edu.bd</p>
+                    <p>Phone: +880 1234-567890</p>
+                    <p>Daffodil International University</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DIU CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

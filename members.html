@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us - DIU CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="photos/clubLogo1.jpg" alt="CIS Club Logo">
+                <span>DIU CIS Club</span>
+            </a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="members.html" class="active">Join</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Join DIU CIS Club</h1>
+            <p>Become part of a vibrant community of tech enthusiasts</p>
+        </div>
+    </section>
+
+    <!-- Membership Benefits -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Membership Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎓</div>
+                    <h3>Free Workshops</h3>
+                    <p>Access to exclusive workshops on the latest technologies and programming languages.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏆</div>
+                    <h3>Competitions</h3>
+                    <p>Participate in coding competitions, hackathons, and tech challenges with prizes.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Networking</h3>
+                    <p>Connect with industry professionals, alumni, and fellow students in the tech field.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3>Resources</h3>
+                    <p>Access to learning materials, project templates, and exclusive club resources.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3>Career Support</h3>
+                    <p>Get help with resume building, interview preparation, and job placement assistance.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Projects</h3>
+                    <p>Collaborate on real-world projects and build your portfolio with team members.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Form -->
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Become a Member</h2>
+            <div class="form-container">
+                <form id="joinForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                        <span class="error">Please enter your full name</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentId">Student ID *</label>
+                        <input type="text" id="studentId" name="studentId" required>
+                        <span class="error">Please enter your student ID</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error">Please enter a valid email address</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <span class="error">Please enter a valid phone number</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="CSE">Computer Science & Engineering</option>
+                            <option value="SWE">Software Engineering</option>
+                            <option value="IT">Information Technology</option>
+                            <option value="CIS">Computer & Information Science</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <span class="error">Please select your department</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="year">Year of Study *</label>
+                        <select id="year" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">1st Year</option>
+                            <option value="2">2nd Year</option>
+                            <option value="3">3rd Year</option>
+                            <option value="4">4th Year</option>
+                        </select>
+                        <span class="error">Please select your year of study</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interests">Areas of Interest</label>
+                        <textarea id="interests" name="interests" placeholder="e.g., Web Development, AI/ML, Cybersecurity, Mobile Apps..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Previous Experience (Optional)</label>
+                        <textarea id="experience" name="experience" placeholder="Tell us about your programming experience, projects, or relevant skills..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="agree" name="agree" required style="width: auto; margin-right: 0.5rem;">
+                            I agree to the club's terms and conditions *
+                        </label>
+                        <span class="error" style="display: block; margin-top: 0.5rem;">You must agree to the terms</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DIU CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="events.html">Events</a>
+                    <a href="members.html">Join</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <a href="resources.html">Projects</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: cisclub@diu.edu.bd</p>
+                    <p>Phone: +880 1234-567890</p>
+                    <p>Daffodil International University</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DIU CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

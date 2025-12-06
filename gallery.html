@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - DIU CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="photos/clubLogo1.jpg" alt="CIS Club Logo">
+                <span>DIU CIS Club</span>
+            </a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="members.html">Join</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(37, 99, 235, 0.7), rgba(30, 64, 175, 0.7)), url('photos/coverphotoclub.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <div class="hero-content">
+            <h1>Photo Gallery</h1>
+            <p>Memories from our events, workshops, and activities</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Event Photos</h2>
+            
+            <!-- Main Gallery Filter -->
+            <div class="events-filter">
+                <button class="filter-btn active" data-category="all">All Events</button>
+                <button class="filter-btn" data-category="ai-fest">AI Fest</button>
+                <button class="filter-btn" data-category="fun-with-code">Fun With Code</button>
+                <button class="filter-btn" data-category="sports-carnival">CIS Sports Carnival</button>
+                <button class="filter-btn" data-category="him-utshob">Him Utshob</button>
+                <button class="filter-btn" data-category="industry-visit">Industry Visit</button>
+            </div>
+            
+            <!-- Year Filter (shown when a main segment is selected) -->
+            <div class="events-filter" id="yearFilter" style="display: none; margin-top: 1rem;">
+                <button class="filter-btn active" data-year="all">All Years</button>
+            </div>
+            
+            <!-- Category Title -->
+            <h3 id="categoryTitle" class="category-title" style="display: none; text-align: center; font-size: 2rem; margin: 2rem 0; color: var(--text-dark);"></h3>
+            
+            <!-- Gallery Carousel -->
+            <div class="gallery-carousel-container" id="galleryCarousel" style="display: none; position: relative; max-width: 800px; margin: 2rem auto;">
+                <button class="carousel-nav carousel-prev" id="carouselPrev" style="position: absolute; left: -50px; top: 50%; transform: translateY(-50%); background: var(--primary-color); color: white; border: none; padding: 1rem; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 10; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">‹</button>
+                <div class="gallery-carousel-item" style="width: 100%; text-align: center;">
+                    <img id="carouselImage" src="" alt="" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-lg); cursor: pointer;">
+                </div>
+                <button class="carousel-nav carousel-next" id="carouselNext" style="position: absolute; right: -50px; top: 50%; transform: translateY(-50%); background: var(--primary-color); color: white; border: none; padding: 1rem; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 10; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">›</button>
+                <div class="carousel-counter" style="text-align: center; margin-top: 1rem; color: var(--text-light); font-weight: 500;" id="carouselCounter"></div>
+            </div>
+            
+            <!-- Gallery Grid (for All Events view) -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="modal" id="lightboxModal">
+        <button class="modal-close" id="closeLightbox">&times;</button>
+        <button class="modal-nav modal-prev" id="prevImage">‹</button>
+        <button class="modal-nav modal-next" id="nextImage">›</button>
+        <div class="modal-content">
+            <img id="lightboxImage" src="" alt="Gallery Image">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DIU CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="events.html">Events</a>
+                    <a href="members.html">Join</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <a href="resources.html">Projects</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: cisclub@diu.edu.bd</p>
+                    <p>Phone: +880 1234-567890</p>
+                    <p>Daffodil International University</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DIU CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
